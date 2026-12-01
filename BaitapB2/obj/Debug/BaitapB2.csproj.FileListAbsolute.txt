@@ -1,8 +1,0 @@
-D:\C#\BaitapB2\bin\Debug\BaitapB2.exe.config
-D:\C#\BaitapB2\bin\Debug\BaitapB2.exe
-D:\C#\BaitapB2\bin\Debug\BaitapB2.pdb
-D:\C#\BaitapB2\obj\Debug\BaitapB2.csproj.AssemblyReference.cache
-D:\C#\BaitapB2\obj\Debug\BaitapB2.csproj.CoreCompileInputs.cache
-D:\C#\BaitapB2\obj\Debug\BaitapB2.exe
-D:\C#\BaitapB2\obj\Debug\BaitapB2.pdb
-D:\C#\BaitapB2\obj\Debug\BaitapB2.exe.config
