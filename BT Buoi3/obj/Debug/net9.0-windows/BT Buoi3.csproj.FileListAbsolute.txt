@@ -1,0 +1,19 @@
+D:\C#\BT Buoi3\bin\Debug\net9.0-windows\BT Buoi3.exe
+D:\C#\BT Buoi3\bin\Debug\net9.0-windows\BT Buoi3.deps.json
+D:\C#\BT Buoi3\bin\Debug\net9.0-windows\BT Buoi3.runtimeconfig.json
+D:\C#\BT Buoi3\bin\Debug\net9.0-windows\BT Buoi3.dll
+D:\C#\BT Buoi3\bin\Debug\net9.0-windows\BT Buoi3.pdb
+D:\C#\BT Buoi3\obj\Debug\net9.0-windows\BT_Buoi3.Form1.resources
+D:\C#\BT Buoi3\obj\Debug\net9.0-windows\BT Buoi3.csproj.GenerateResource.cache
+D:\C#\BT Buoi3\obj\Debug\net9.0-windows\BT Buoi3.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\BT Buoi3\obj\Debug\net9.0-windows\BT Buoi3.AssemblyInfoInputs.cache
+D:\C#\BT Buoi3\obj\Debug\net9.0-windows\BT Buoi3.AssemblyInfo.cs
+D:\C#\BT Buoi3\obj\Debug\net9.0-windows\BT Buoi3.csproj.CoreCompileInputs.cache
+D:\C#\BT Buoi3\obj\Debug\net9.0-windows\BT Buoi3.dll
+D:\C#\BT Buoi3\obj\Debug\net9.0-windows\refint\BT Buoi3.dll
+D:\C#\BT Buoi3\obj\Debug\net9.0-windows\BT Buoi3.pdb
+D:\C#\BT Buoi3\obj\Debug\net9.0-windows\BT Buoi3.genruntimeconfig.cache
+D:\C#\BT Buoi3\obj\Debug\net9.0-windows\ref\BT Buoi3.dll
+D:\C#\BT Buoi3\obj\Debug\net9.0-windows\BT_Buoi3.Form2.resources
+D:\C#\BT Buoi3\obj\Debug\net9.0-windows\BT_Buoi3.Form3.resources
+D:\C#\BT Buoi3\obj\Debug\net9.0-windows\BT_Buoi3.Form4.resources
